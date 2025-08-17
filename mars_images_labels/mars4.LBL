@@ -1,0 +1,90 @@
+PDS_VERSION_ID               = PDS3
+
+/* Identification Information */
+DATA_SET_ID                  = "MRO-M-CTX-HiROC-V1.0"
+PRODUCT_ID                   = "V15_086007_1528_XN_27S359W"
+PRODUCER_INSTITUTION_NAME    = "UNIVERSITY OF ARIZONA"
+PRDOUCER_ID                  = "UA"
+PRODUCER_FULL_NAME           = "ALFRED MCEWEN"
+SOURCE_PRODUCT_ID            = NULL
+MISSION_NAME                 = "MARS RECONNAISSANCE ORBITER"
+SPACECRAFT_NAME              = "MARS RECONNAISSANCE ORBITER"
+INSTRUMENT_NAME              = "CONTEXT CAMERA"
+INSTRUMENT_ID                = "MRO-CTX"
+TARGET_NAME                  = "MARS"
+START_TIME                   = "2024-12-01T00:04:53.137"
+ORBIT_NUMBER                 = 86007
+SPACECRAFT_CLOCK_START_COUNT = "1417478754:010"
+PRODUCT_CREATION_TIME        = 2025-06-09T02:49:10
+SOFTWARE_NAME                = "CTX_Finalizer (1.10 2020/04/29 05:19:10)"
+NOTE                         = "Special map product for HiROC"
+
+OBJECT = IMAGE_MAP_PROJECTION
+    MAP_PROJECTION_TYPE          = "EQUIRECTANGULAR"
+    PROJECTION_LATITUDE_TYPE     = PLANETOCENTRIC
+    A_AXIS_RADIUS                = 3396.19 <KM>
+    B_AXIS_RADIUS                = 3396.19 <KM>
+    C_AXIS_RADIUS                = 3376.2 <KM>
+    FIRST_STANDARD_PARALLEL      = "N/A"
+    SECOND_STANDARD_PARALLEL     = "N/A"
+    COORDINATE_SYSTEM_NAME       = PLANETOCENTRIC
+    POSITIVE_LONGITUDE_DIRECTION = EAST
+    KEYWORD_LATITUDE_TYPE        = PLANETOCENTRIC
+    CENTER_LATITUDE              = -25 <DEG>
+    CENTER_LONGITUDE             = 0.97273419241755 <DEG>
+    LINE_FIRST_PIXEL             = 1
+    LINE_LAST_PIXEL              = 39602
+    SAMPLE_FIRST_PIXEL           = 1
+    SAMPLE_LAST_PIXEL            = 8603
+    MAP_PROJECTION_ROTATION      = 0.0 <DEG>
+    MAP_RESOLUTION               = 11842.385738967 <PIX/DEG>
+    MAP_SCALE                    = 0.005 <KM/PIXEL>
+    MAXIMUM_LATITUDE             = -25.210540403297 <DEG>
+    MINIMUM_LATITUDE             = -28.554522623637 <DEG>
+    EASTERNMOST_LONGITUDE        = 1.3735058099671 <DEG>
+    WESTERNMOST_LONGITUDE        = 0.57196257486801 <DEG>
+    LINE_PROJECTION_OFFSET       = -298552.5 <PIXEL>
+    SAMPLE_PROJECTION_OFFSET     = 4301.5 <PIXEL>
+END_OBJECT = IMAGE_MAP_PROJECTION
+
+/* The JPEG2000 image data file associated with this label. */
+OBJECT = COMPRESSED_FILE
+    FILE_NAME                  = "V15_086007_1528_XN_27S359W.JP2"
+    RECORD_TYPE                = UNDEFINED
+    ENCODING_TYPE              = "JP2"
+    ENCODING_TYPE_VERSION_NAME = "ISO/IEC15444-1:2004"
+    INTERCHANGE_FORMAT         = BINARY
+    /* The name of the original source file. */
+    UNCOMPRESSED_FILE_NAME     = "V15_086007_1528_XN_27S359W.5497.img"
+    /* The amount of original image data. */
+    REQUIRED_STORAGE_BYTES     = 340696006 <BYTES>
+    ^DESCRIPTION               = "JP2INFO.TXT"
+END_OBJECT = COMPRESSED_FILE
+
+/* The source image data definition. */
+OBJECT = UNCOMPRESSED_FILE
+    FILE_NAME    = "V15_086007_1528_XN_27S359W.5497.img"
+    RECORD_TYPE  = FIXED_LENGTH
+    RECORD_BYTES = 8603 <BYTES>
+    FILE_RECORDS = 39602
+    ^IMAGE       = "V15_086007_1528_XN_27S359W.5497.img"
+    OBJECT = IMAGE
+        LINES                      = 39602
+        LINE_SAMPLES               = 8603
+        BANDS                      = 1
+        CENTER_FILTER_WAVELENGTH   = 0.65 <micrometers>
+        BANDWIDTH                  = 0.15 <micrometers>
+        BAND_STORAGE_TYPE          = BAND_SEQUENTIAL
+        OFFSET                     = 0.062781846554035
+        SCALING_FACTOR             = 2.69059413320828e-04
+        SAMPLE_BITS                = 8
+        SAMPLE_BIT_MASK            = 2#11111111#
+        SAMPLE_TYPE                = MSB_UNSIGNED_INTEGER
+        CORE_NULL                  = 0
+        CORE_LOW_REPR_SATURATION   = 1
+        CORE_LOW_INSTR_SATURATION  = 1
+        CORE_HIGH_REPR_SATURATION  = 255
+        CORE_HIGH_INSTR_SATURATION = 255
+    END_OBJECT = IMAGE
+END_OBJECT = UNCOMPRESSED_FILE
+END
